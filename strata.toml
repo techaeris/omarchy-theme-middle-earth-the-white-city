@@ -1,0 +1,21 @@
+# Middle Earth - The White City — Custom Strata File Manager Dark Palette
+# CarbonOLED Black (#050608), Minas Tirith Shadow (#0e1117), Sterling Silver (#f8fafc / #e2e8f0),
+# Moonlight Andúril Blue (#7dd3fc), sparse Gondor Gold (#d4af37), Emerald (#10b981), Crimson (#dc2626).
+
+[[themes]]
+id = "middle-earth-the-white-city"
+name = "Middle Earth - The White City"
+background = "#050608"
+surface = "#0e1117"
+text = "#e2e8f0"
+accent = "#7dd3fc"
+danger = "#dc2626"
+muted = "#161b26"
+highlight = "#162436"
+border = "#1e2636"
+dim_text = "#64748b"
+syntax_keyword = "#d4af37"
+syntax_string = "#10b981"
+syntax_constant = "#bae6fd"
+syntax_type = "#f8fafc"
+syntax_preprocessor = "#94a3b8"

@@ -1,0 +1,18 @@
+/* Middle Earth - The White City — Moonlit Marble on CarbonOLED Waybar Palette */
+@define-color background #050608;
+@define-color surface #0e1117;
+@define-color raised #161b26;
+@define-color selection #162436;
+@define-color foreground #e2e8f0;
+@define-color bright_foreground #f8fafc;
+@define-color accent #f8fafc;
+@define-color accent_silver #e2e8f0;
+@define-color accent_moonlight #7dd3fc;
+@define-color accent_steel #94a3b8;
+@define-color accent_gold #d4af37;
+@define-color warning #fbbf24;
+@define-color crimson #dc2626;
+@define-color critical #ef4444;
+@define-color emerald #10b981;
+@define-color muted #64748b;
+@define-color border #1e2636;

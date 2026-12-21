@@ -1,0 +1,83 @@
+# Middle Earth - The White City (`middle-earth-the-white-city`)
+# Omarchy 4.6+ Dark Theme Palette — Moonlit Marble on CarbonOLED
+# Built natively on Omarchy 4.6's colors.toml template engine • built by TECHAERIS
+# Select Stained-Glass Artwork (`itsdone2000_*`) by @ItsDone2000; remaining plates by Techaeris
+#
+# Core Palette:
+#   Canvas / Surfaces: CarbonOLED Black (#050608), True OLED Black (#000000),
+#                      Minas Tirith Shadow (#0e1117), Carved Stone (#161b26)
+#   Primary Accent:    Sterling Silver / White Tree (#f8fafc / #e2e8f0)
+#   Secondary Accent:  Moonlight / Andúril Steel Blue (#7dd3fc / #94a3b8)
+#   Tertiary Accent:   Gondor Gold / Torchlight (#d4af37 / #fbbf24) — used sparingly
+#   Semantic Tones:    Ithilien Emerald (#10b981) & Mordor Crimson (#dc2626)
+#   Muted Stone Ink:   Weathered Marble (#64748b)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#e2e8f0"
+accent_secondary = "#7dd3fc"
+icon_mark = "#e2e8f0"
+cursor = "#7dd3fc"
+selection = "#162436"
+selection_background = "#162436"
+selection_foreground = "#f8fafc"
+muted = "#64748b"
+
+# Boot Splash & Login Accents
+splash_accent = "#e2e8f0"
+splash_foreground = "#f8fafc"
+
+# Backgrounds (CarbonOLED Black & Minas Tirith Shadow)
+background = "#050608"
+dark_surface = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#0e1117"
+
+# Foregrounds (Sterling Silver & Crisp White Tree Ink — 16.2:1+ WCAG AAA on #050608)
+foreground = "#e2e8f0"
+dark_foreground = "#64748b"
+light_foreground = "#f1f5f9"
+bright_foreground = "#f8fafc"
+
+# Hyprland & Shell Active/Inactive Borders
+# Active: Sterling Silver (#e2e8f0) -> Moonlight Andúril Blue (#7dd3fc) at 45deg
+# Inactive: Subtle Carved Minas Tirith Shadow
+hyprland_active_border = "rgba(e2e8f0ee) rgba(7dd3fcee) 45deg"
+hyprland_inactive_border = "rgba(1e2636cc)"
+
+# Semantic Colors (Moonlit Marble, Andúril Steel, Gondor Gold, Emerald & Crimson)
+red = "#dc2626"
+green = "#10b981"
+yellow = "#d4af37"
+orange = "#fbbf24"
+blue = "#7dd3fc"
+magenta = "#a78bfa"
+cyan = "#94a3b8"
+brown = "#b48a5a"
+
+bright_red = "#ef4444"
+bright_green = "#34d399"
+bright_yellow = "#fbbf24"
+bright_blue = "#bae6fd"
+bright_magenta = "#c4b5fd"
+bright_cyan = "#cbd5e1"
+
+# Standard 16-Color ANSI Palette (Moonlit Marble on CarbonOLED)
+color0 = "#050608"
+color1 = "#dc2626"
+color2 = "#10b981"
+color3 = "#d4af37"
+color4 = "#7dd3fc"
+color5 = "#a78bfa"
+color6 = "#94a3b8"
+color7 = "#e2e8f0"
+color8 = "#64748b"
+color9 = "#ef4444"
+color10 = "#34d399"
+color11 = "#fbbf24"
+color12 = "#bae6fd"
+color13 = "#c4b5fd"
+color14 = "#cbd5e1"
+color15 = "#f8fafc"

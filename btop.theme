@@ -1,0 +1,98 @@
+# Middle Earth - The White City — btop Theme (Moonlit Marble on CarbonOLED)
+# CarbonOLED Black (#050608), Minas Tirith Shadow (#0e1117), Sterling Silver (#f8fafc / #e2e8f0),
+# Moonlight Andúril Blue (#7dd3fc / #94a3b8), sparse Gondor Gold (#d4af37 / #fbbf24),
+# Ithilien Emerald (#10b981), Mordor Crimson (#dc2626), Muted Stone (#64748b).
+
+# Main background
+theme[main_bg]="#050608"
+
+# Main text color
+theme[main_fg]="#e2e8f0"
+
+# Title color for boxes
+theme[title]="#f8fafc"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#7dd3fc"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#162436"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f8fafc"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#64748b"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#f8fafc"
+
+# Background color of the percentage meters
+theme[meter_bg]="#0e1117"
+
+# Misc colors for processes box
+theme[proc_misc]="#7dd3fc"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#7dd3fc"
+theme[mem_box]="#e2e8f0"
+theme[net_box]="#10b981"
+theme[proc_box]="#64748b"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1e2636"
+
+# Temperature graph color (Moonlight Blue -> Gondor Gold -> Mordor Crimson)
+theme[temp_start]="#7dd3fc"
+theme[temp_mid]="#d4af37"
+theme[temp_end]="#dc2626"
+
+# CPU graph colors (Steel Slate -> Moonlight Blue -> Sterling Silver)
+theme[cpu_start]="#94a3b8"
+theme[cpu_mid]="#7dd3fc"
+theme[cpu_end]="#f8fafc"
+
+# Mem/Disk free meter (Steel Blue -> Ithilien Emerald -> Bright Emerald)
+theme[free_start]="#7dd3fc"
+theme[free_mid]="#10b981"
+theme[free_end]="#34d399"
+
+# Mem/Disk cached meter (Muted Stone -> Steel Silver -> Moonlight Blue)
+theme[cached_start]="#64748b"
+theme[cached_mid]="#94a3b8"
+theme[cached_end]="#7dd3fc"
+
+# Mem/Disk available meter (Moonlight Blue -> Sterling Silver -> Gondor Gold)
+theme[available_start]="#7dd3fc"
+theme[available_mid]="#e2e8f0"
+theme[available_end]="#d4af37"
+
+# Mem/Disk used meter (Gondor Gold -> Torchlight Amber -> Mordor Crimson)
+theme[used_start]="#d4af37"
+theme[used_mid]="#fbbf24"
+theme[used_end]="#dc2626"
+
+# Download graph colors (Steel Slate -> Moonlight Blue -> Bright Ice)
+theme[download_start]="#94a3b8"
+theme[download_mid]="#7dd3fc"
+theme[download_end]="#bae6fd"
+
+# Upload graph colors (Sterling Silver -> Gondor Gold -> Torchlight)
+theme[upload_start]="#e2e8f0"
+theme[upload_mid]="#d4af37"
+theme[upload_end]="#fbbf24"
+
+# Process box color gradient
+theme[process_start]="#7dd3fc"
+theme[process_mid]="#d4af37"
+theme[process_end]="#dc2626"
+
+# Graph gradient colors (CarbonOLED -> Minas Tirith Shadow -> Steel -> Moonlight -> Silver -> Gold -> Crimson)
+theme[gradient_color_0]="#000000"
+theme[gradient_color_1]="#0e1117"
+theme[gradient_color_2]="#162436"
+theme[gradient_color_3]="#64748b"
+theme[gradient_color_4]="#94a3b8"
+theme[gradient_color_5]="#7dd3fc"
+theme[gradient_color_6]="#d4af37"
+theme[gradient_color_7]="#dc2626"

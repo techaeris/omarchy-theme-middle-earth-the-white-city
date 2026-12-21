@@ -1,0 +1,52 @@
+#!/usr/bin/env bash
+# Omarchy 4.6+ theme-set hook: automatically switch ~/.config/fastfetch/config.jsonc
+# and symlink matching ASCII logo files from either fastfetch/*.txt or ascii/*.txt
+# whenever a theme with a bundled fastfetch/config.jsonc is activated.
+set -euo pipefail
+
+RAW_THEME="${1:-}"
+if [[ -z "$RAW_THEME" ]]; then
+  for candidate in \
+    "$HOME/.local/state/omarchy/current/theme.name" \
+    "$HOME/.config/omarchy/current/theme.name"; do
+    if [[ -r "$candidate" ]]; then
+      RAW_THEME="$(<"$candidate")"
+      break
+    fi
+  done
+fi
+
+THEME_SLUG="$(printf '%s' "$RAW_THEME" | tr '[:upper:]' '[:lower:]' | sed -E 's/^[[:space:]]+|[[:space:]]+$//g; s/[[:space:]_]+/-/g')"
+BASE_SLUG="${THEME_SLUG%%.bak.*}"
+[[ -n "$BASE_SLUG" ]] || exit 0
+
+THEME_ROOT=""
+for root in \
+  "$HOME/.config/omarchy/themes/$THEME_SLUG" \
+  "$HOME/.config/omarchy/themes/$BASE_SLUG" \
+  "$HOME/Projects/omarchy-theme-$BASE_SLUG" \
+  "$HOME/Projects/omarchy-$BASE_SLUG-theme"; do
+  if [[ -f "$root/fastfetch/config.jsonc" ]]; then
+    THEME_ROOT="$root"
+    break
+  fi
+done
+
+[[ -n "$THEME_ROOT" ]] || exit 0
+
+FF_DEST="$HOME/.config/fastfetch"
+mkdir -p "$FF_DEST"
+
+for sub in fastfetch ascii; do
+  if [[ -d "$THEME_ROOT/$sub" ]]; then
+    for logo in "$THEME_ROOT/$sub/"*.txt; do
+      [[ -f "$logo" ]] || continue
+      ln -sfn "$logo" "$FF_DEST/$(basename "$logo")"
+    done
+  fi
+done
+
+if [[ -f "$FF_DEST/config.jsonc" && ! -L "$FF_DEST/config.jsonc" ]]; then
+  cp "$FF_DEST/config.jsonc" "$FF_DEST/config.jsonc.bak.$(date +%Y%m%d-%H%M%S)"
+fi
+ln -sfn "$THEME_ROOT/fastfetch/config.jsonc" "$FF_DEST/config.jsonc"

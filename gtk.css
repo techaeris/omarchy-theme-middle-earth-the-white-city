@@ -1,0 +1,53 @@
+/* Middle Earth - The White City — GTK 3 & GTK 4 Moonlit Marble Palette */
+@define-color background #050608;
+@define-color oled_black #000000;
+@define-color shadow_stone #0e1117;
+@define-color carved_stone #161b26;
+@define-color selection_steel #162436;
+@define-color foreground #e2e8f0;
+@define-color bright_foreground #f8fafc;
+@define-color muted_stone #64748b;
+@define-color steel_silver #94a3b8;
+@define-color moonlight_blue #7dd3fc;
+@define-color gondor_gold #d4af37;
+@define-color torch_amber #fbbf24;
+@define-color mordor_crimson #dc2626;
+@define-color bright_crimson #ef4444;
+@define-color ithilien_emerald #10b981;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @oled_black;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @shadow_stone;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@steel_silver, 0.36);
+@define-color card_bg_color @shadow_stone;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @shadow_stone;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @moonlight_blue;
+@define-color accent_fg_color @oled_black;
+@define-color accent_color @moonlight_blue;
+@define-color destructive_bg_color @mordor_crimson;
+@define-color destructive_fg_color @bright_foreground;
+@define-color success_bg_color @ithilien_emerald;
+@define-color success_fg_color @oled_black;
+@define-color warning_bg_color @gondor_gold;
+@define-color warning_fg_color @oled_black;
+@define-color error_bg_color @bright_crimson;
+@define-color error_fg_color @bright_foreground;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_steel;
+@define-color theme_selected_fg_color @bright_foreground;
+@define-color insensitive_fg_color @muted_stone;
+@define-color borders alpha(@steel_silver, 0.28);
