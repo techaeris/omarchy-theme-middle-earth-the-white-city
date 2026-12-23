@@ -1,0 +1,44 @@
+# Middle Earth - The White City — Starship Prompt
+# Minimal prompt mapped to the Middle Earth - The White City palette
+# Palette: Base (#050608) | Border (#162436) | Muted (#64748B) |
+#          Foreground (#E2E8F0) | Accent (#7DD3FC) | Critical (#EF4444)
+
+add_newline = true
+command_timeout = 200
+format = "$directory$git_branch$git_status$cmd_duration$character"
+
+[character]
+success_symbol = "[❯](bold #7DD3FC)"
+error_symbol = "[❯](dimmed #64748B)"
+
+[directory]
+style = "#64748B"
+truncation_length = 2
+truncation_symbol = "…/"
+repo_root_style = "bold #64748B"
+repo_root_format = "[$repo_root]($repo_root_style)[$path]($style)[$read_only]($read_only_style) "
+read_only = " 󰌾"
+read_only_style = "#EF4444"
+
+[git_branch]
+format = "[$branch]($style) "
+style = "#E2E8F0"
+
+[git_status]
+format = '[$all_status$ahead_behind]($style)'
+style = "#E2E8F0"
+modified = "[●](#7DD3FC) "
+untracked = "[?](#7DD3FC) "
+deleted = "[×](#EF4444) "
+conflicted = "[!](#EF4444 bold) "
+staged = "[+](#E2E8F0) "
+renamed = "[»](#E2E8F0) "
+ahead = "[⇡${count}](#E2E8F0) "
+behind = "[⇣${count}](#64748B) "
+diverged = "[⇕⇡${ahead_count}⇣${behind_count}](#7DD3FC) "
+up_to_date = ""
+stashed = ""
+
+[cmd_duration]
+min_time = 2_000
+format = "[$duration](#64748B) "

@@ -1,0 +1,53 @@
+# Middle Earth - The White City — Mako Notification Theme
+# Surface (#0E1117), Base (#050608), Foreground (#E2E8F0),
+# Border (#162436), Muted (#64748B), Accent (#7DD3FC / #EF4444)
+
+# Typography & Layout
+font=JetBrainsMono Nerd Font 10.5
+anchor=top-right
+layer=overlay
+width=360
+height=140
+margin=12
+padding=14,16
+max-visible=5
+sort=-time
+markup=1
+actions=1
+icons=1
+max-icon-size=40
+format=<b>%s</b>\n%b
+
+# Surface, Sharp Geometry & Primary Accent Border
+background-color=#0E1117EE
+text-color=#E2E8F0
+border-size=1
+border-color=#7DD3FC
+border-radius=0
+progress-color=over #7DD3FC44
+
+# Sensible Timeouts
+default-timeout=5000
+ignore-timeout=0
+
+[urgency=low]
+background-color=#0E1117E6
+text-color=#64748B
+border-color=#162436
+border-size=1
+default-timeout=3500
+
+[urgency=normal]
+background-color=#0E1117EE
+text-color=#E2E8F0
+border-color=#7DD3FC
+border-size=1
+default-timeout=5000
+
+[urgency=high]
+background-color=#050608F5
+text-color=#E2E8F0
+border-color=#EF4444
+border-size=3
+default-timeout=0
+ignore-timeout=1
